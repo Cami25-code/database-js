@@ -1,0 +1,56 @@
+{
+  "tables": {
+    "utilisateurs": [
+      {
+        "nom": "Bob",
+        "role": "superadmin",
+        "id": 1781445711978
+      },
+      {
+        "nom": "Ibrahima",
+        "role": "dev",
+        "id": 1781445786226
+      },
+      {
+        "nom": "Aissa",
+        "role": "admin",
+        "id": 1781445786238
+      },
+      {
+        "nom": "Malick",
+        "role": "user",
+        "id": 1781445786240
+      },
+      {
+        "nom": "Ibrahima",
+        "role": "dev",
+        "id": 1781446287042
+      },
+      {
+        "nom": "Aissa",
+        "role": "admin",
+        "id": 1781446287044
+      },
+      {
+        "nom": "Malick",
+        "role": "user",
+        "id": 1781446287046
+      },
+      {
+        "nom": "Ibrahima",
+        "role": "dev",
+        "id": 1781446710652
+      },
+      {
+        "nom": "Aissa",
+        "role": "admin",
+        "id": 1781446710653
+      },
+      {
+        "nom": "Malick",
+        "role": "user",
+        "id": 1781446710655
+      }
+    ]
+  }
+}
